@@ -1,6 +1,6 @@
 ### Forward Deployed Engineer at [Can/Am Technologies](https://canamtechnologies.com)
 
-I am a forward-deployed engineer responsible building integrations with third-party vendors. I work on every part of the project including building prototypes, gathering technical requirements, supporting vendor build-out efforts, and implementation and delivery of the integration. ([See more](https://sumnerevans.com/portfolio/#experience-canam-fde))
+I am a forward deployed engineer responsible building integrations with third-party vendors. I work on every part of the project including building prototypes, gathering technical requirements, supporting vendor build-out efforts, and implementation and delivery of the integration. ([See more](https://sumnerevans.com/portfolio/#experience-canam-fde))
 
 In my free time, I write software primarily in Go, often related to [Matrix](https://matrix.org), fueled by 🍣 and bad decisions.
 
